@@ -1,0 +1,26 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "scottleegd.toggle-dash-orb",
+	"name": "Toggle Dash Orb",
+	"version": "v1.0.0",
+	"developer": "ScottLeeGD",
+	"description": "Click once to dash, click again to stop!",
+	"links": {
+		"source": "https://github.com"
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable Toggle Dash Orb",
+			"description": "Check to turn on Toggle Dash Orb, or uncheck to use normal dash orbs.",
+			"default": true
+		}
+	}
+}
+
